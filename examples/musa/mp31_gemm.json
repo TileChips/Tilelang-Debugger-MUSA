@@ -1,0 +1,21 @@
+{
+  "schema": 3,
+  "source": "mp31_gemm.py",
+  "points": [
+    {
+      "id": "acc",
+      "line": 23,
+      "when": "before",
+      "buffer": "acc",
+      "block": [
+        0,
+        0,
+        0
+      ],
+      "loops": [],
+      "collective": {
+        "ready": true
+      }
+    }
+  ]
+}

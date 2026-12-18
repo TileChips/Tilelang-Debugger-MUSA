@@ -1,0 +1,7 @@
+{
+  "schema": 3,
+  "source": "scalar.py",
+  "points": [
+    {"id": "sum", "line": 13, "when": "after", "buffer": "value", "block": [0, 0, 0], "thread": 3, "loops": []}
+  ]
+}

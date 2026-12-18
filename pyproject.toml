@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tilelang-debugger"
+version = "0.2.0"
+description = "TileLang source instrumentation, diagnostics and reporting on MUSA S5000"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+musa = ["tilelang_musa==0.1.12+musa.5"]
+layout = ["matplotlib"]
+test = ["pytest"]
+
+[project.scripts]
+tilelang-debugger = "tilelang_debugger.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tilelang_debugger = ["contracts.json"]
+"tilelang_debugger.reporting" = ["templates/*.html", "assets/*.css", "assets/*.js"]
